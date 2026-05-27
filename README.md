@@ -113,13 +113,13 @@ The framework uses SLF4J logging for tracking API execution flow, request handli
 
 ## Screenshots
 
-### Sample Report
-
-<img width="1915" height="930" alt="image" src="https://github.com/user-attachments/assets/d092c35c-faa3-4810-9048-11cd0952910f" />
-
 ### Sample Log 
 
 <img width="1574" height="867" alt="image" src="https://github.com/user-attachments/assets/b8358053-afa7-4b68-96d7-9281d53ad1a5" />
+
+### Sample Report
+
+<img width="1915" height="930" alt="image" src="https://github.com/user-attachments/assets/d092c35c-faa3-4810-9048-11cd0952910f" />
 
 ## Author
 

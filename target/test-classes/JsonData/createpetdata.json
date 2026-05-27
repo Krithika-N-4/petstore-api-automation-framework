@@ -1,0 +1,18 @@
+{
+  "id": 219,
+  "category": {
+    "id": 219,
+    "name": "Jimmy"
+  },
+  "name": "Jimmy",
+  "photoUrls": [
+    "jimmy.jpg"
+  ],
+  "tags": [
+    {
+      "id": 219,
+      "name": "Jimmy"
+    }
+  ],
+  "status": "available"
+}

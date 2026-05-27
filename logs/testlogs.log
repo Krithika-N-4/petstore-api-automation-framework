@@ -1,0 +1,275 @@
+26-04-2026_16:37:58 [main] INFO  com.baseSteps.BaseSteps - Baseuri loaded
+26-04-2026_16:37:59 [main] INFO  com.baseSteps.BaseSteps - Starting test: Create a pet
+26-04-2026_16:38:02 [main] INFO  com.stepDefinition.PetstoreSteps - post pet - endpoint initiated
+26-04-2026_16:38:02 [main] INFO  com.stepDefinition.PetstoreSteps - Create a pet id : 160
+26-04-2026_16:38:02 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "id": 160,
+    "category": {
+        "id": 160,
+        "name": "Jimmy"
+    },
+    "name": "Jimmy",
+    "photoUrls": [
+        "jimmy.jpg"
+    ],
+    "tags": [
+        {
+            "id": 160,
+            "name": "Jimmy"
+        }
+    ],
+    "status": "available"
+}
+26-04-2026_16:38:02 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Create a pet
+26-04-2026_16:38:02 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_16:38:02 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get a pet by petId
+26-04-2026_16:38:03 [main] INFO  com.stepDefinition.PetstoreSteps - get pet - endpoint initiated
+26-04-2026_16:38:03 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+26-04-2026_16:38:03 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Get a pet by petId
+26-04-2026_16:38:03 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_16:38:03 [main] INFO  com.baseSteps.BaseSteps - Starting test: Create a user
+26-04-2026_16:38:05 [main] INFO  com.stepDefinition.PetstoreSteps - post user - endpoint initiated
+26-04-2026_16:38:05 [main] INFO  com.stepDefinition.PetstoreSteps - username : Mike_Wheeler
+26-04-2026_16:38:05 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "code": 500,
+    "type": "unknown",
+    "message": "something bad happened"
+}
+26-04-2026_16:38:05 [main] ERROR com.baseSteps.BaseSteps - Test Failed - Create a user
+26-04-2026_16:38:05 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_16:38:05 [main] INFO  com.baseSteps.BaseSteps - Starting test: Update a user
+26-04-2026_16:38:06 [main] INFO  com.stepDefinition.PetstoreSteps - put user - endpoint initiated
+26-04-2026_16:38:06 [main] INFO  com.stepDefinition.PetstoreSteps - username : null
+26-04-2026_16:38:07 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "code": 200,
+    "type": "unknown",
+    "message": "1011"
+}
+26-04-2026_16:38:07 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Update a user
+26-04-2026_16:38:07 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_16:38:07 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get a user by username
+26-04-2026_16:38:08 [main] INFO  com.stepDefinition.PetstoreSteps - get user - endpoint initiated
+26-04-2026_16:38:08 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+26-04-2026_16:38:08 [main] ERROR com.baseSteps.BaseSteps - Test Failed - Get a user by username
+26-04-2026_16:38:08 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_16:42:27 [main] INFO  com.baseSteps.BaseSteps - Baseuri loaded
+26-04-2026_16:42:28 [main] INFO  com.baseSteps.BaseSteps - Starting test: Create a pet
+26-04-2026_16:42:30 [main] INFO  com.stepDefinition.PetstoreSteps - post pet - endpoint initiated
+26-04-2026_16:42:30 [main] INFO  com.stepDefinition.PetstoreSteps - Create a pet id : 229
+26-04-2026_16:42:30 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "id": 229,
+    "category": {
+        "id": 229,
+        "name": "Jimmy"
+    },
+    "name": "Jimmy",
+    "photoUrls": [
+        "jimmy.jpg"
+    ],
+    "tags": [
+        {
+            "id": 229,
+            "name": "Jimmy"
+        }
+    ],
+    "status": "available"
+}
+26-04-2026_16:42:30 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Create a pet
+26-04-2026_16:42:30 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_16:42:30 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get a pet by petId
+26-04-2026_16:42:31 [main] INFO  com.stepDefinition.PetstoreSteps - get pet - endpoint initiated
+26-04-2026_16:42:31 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+26-04-2026_16:42:31 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Get a pet by petId
+26-04-2026_16:42:31 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_16:42:31 [main] INFO  com.baseSteps.BaseSteps - Starting test: Create a user
+26-04-2026_16:42:32 [main] INFO  com.stepDefinition.PetstoreSteps - post user - endpoint initiated
+26-04-2026_16:42:33 [main] INFO  com.stepDefinition.PetstoreSteps - username : Kevin_M
+26-04-2026_16:42:33 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "code": 500,
+    "type": "unknown",
+    "message": "something bad happened"
+}
+26-04-2026_16:42:33 [main] ERROR com.baseSteps.BaseSteps - Test Failed - Create a user
+26-04-2026_16:42:33 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_16:42:33 [main] INFO  com.baseSteps.BaseSteps - Starting test: Update a user
+26-04-2026_16:42:34 [main] INFO  com.stepDefinition.PetstoreSteps - put user - endpoint initiated
+26-04-2026_16:42:34 [main] INFO  com.stepDefinition.PetstoreSteps - username : null
+26-04-2026_16:42:34 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "code": 200,
+    "type": "unknown",
+    "message": "10105"
+}
+26-04-2026_16:42:34 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Update a user
+26-04-2026_16:42:34 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_16:42:34 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get a user by username
+26-04-2026_16:42:35 [main] INFO  com.stepDefinition.PetstoreSteps - get user - endpoint initiated
+26-04-2026_16:42:35 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+26-04-2026_16:42:35 [main] ERROR com.baseSteps.BaseSteps - Test Failed - Get a user by username
+26-04-2026_16:42:35 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_17:44:31 [main] INFO  com.baseSteps.BaseSteps - Baseuri loaded
+26-04-2026_17:44:32 [main] INFO  com.baseSteps.BaseSteps - Starting test: Create a pet
+26-04-2026_17:44:34 [main] INFO  com.stepDefinition.PetstoreSteps - post pet - endpoint initiated
+26-04-2026_17:44:35 [main] INFO  com.stepDefinition.PetstoreSteps - Create a pet id : 219
+26-04-2026_17:44:35 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "id": 219,
+    "category": {
+        "id": 219,
+        "name": "Jimmy"
+    },
+    "name": "Jimmy",
+    "photoUrls": [
+        "jimmy.jpg"
+    ],
+    "tags": [
+        {
+            "id": 219,
+            "name": "Jimmy"
+        }
+    ],
+    "status": "available"
+}
+26-04-2026_17:44:35 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Create a pet
+26-04-2026_17:44:35 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_17:44:35 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get a pet by petId
+26-04-2026_17:44:36 [main] INFO  com.stepDefinition.PetstoreSteps - get pet - endpoint initiated
+26-04-2026_17:44:36 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+26-04-2026_17:44:36 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Get a pet by petId
+26-04-2026_17:44:36 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_17:44:36 [main] INFO  com.baseSteps.BaseSteps - Starting test: Create a user
+26-04-2026_17:44:37 [main] INFO  com.stepDefinition.PetstoreSteps - post user - endpoint initiated
+26-04-2026_17:44:37 [main] INFO  com.stepDefinition.PetstoreSteps - username : AP_love
+26-04-2026_17:44:37 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "code": 200,
+    "type": "unknown",
+    "message": "ok"
+}
+26-04-2026_17:44:37 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Create a user
+26-04-2026_17:44:37 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_17:44:37 [main] INFO  com.baseSteps.BaseSteps - Starting test: Update a user
+26-04-2026_17:44:38 [main] INFO  com.stepDefinition.PetstoreSteps - put user - endpoint initiated
+26-04-2026_17:44:38 [main] INFO  com.stepDefinition.PetstoreSteps - username : null
+26-04-2026_17:44:38 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "code": 200,
+    "type": "unknown",
+    "message": "10185"
+}
+26-04-2026_17:44:38 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Update a user
+26-04-2026_17:44:38 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_17:44:38 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get a user by username
+26-04-2026_17:44:39 [main] INFO  com.stepDefinition.PetstoreSteps - get user - endpoint initiated
+26-04-2026_17:44:39 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+26-04-2026_17:44:39 [main] ERROR com.baseSteps.BaseSteps - Test Failed - Get a user by username
+26-04-2026_17:44:39 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_18:36:11 [main] INFO  com.baseSteps.BaseSteps - Baseuri loaded
+26-04-2026_18:36:12 [main] INFO  com.baseSteps.BaseSteps - Starting test: Create a pet
+26-04-2026_18:36:14 [main] INFO  com.stepDefinition.PetstoreSteps - post pet - endpoint initiated
+26-04-2026_18:36:15 [main] INFO  com.stepDefinition.PetstoreSteps - Create a pet id : 219
+26-04-2026_18:36:15 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "id": 219,
+    "category": {
+        "id": 219,
+        "name": "Jimmy"
+    },
+    "name": "Jimmy",
+    "photoUrls": [
+        "jimmy.jpg"
+    ],
+    "tags": [
+        {
+            "id": 219,
+            "name": "Jimmy"
+        }
+    ],
+    "status": "available"
+}
+26-04-2026_18:36:15 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Create a pet
+26-04-2026_18:36:15 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_18:36:15 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get a pet by petId
+26-04-2026_18:36:16 [main] INFO  com.stepDefinition.PetstoreSteps - get pet - endpoint initiated
+26-04-2026_18:36:16 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+26-04-2026_18:36:16 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Get a pet by petId
+26-04-2026_18:36:16 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_18:36:16 [main] INFO  com.baseSteps.BaseSteps - Starting test: Create a user
+26-04-2026_18:36:17 [main] INFO  com.stepDefinition.PetstoreSteps - post user - endpoint initiated
+26-04-2026_18:36:17 [main] INFO  com.stepDefinition.PetstoreSteps - username : AP_love
+26-04-2026_18:36:17 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "code": 200,
+    "type": "unknown",
+    "message": "ok"
+}
+26-04-2026_18:36:17 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Create a user
+26-04-2026_18:36:17 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_18:36:17 [main] INFO  com.baseSteps.BaseSteps - Starting test: Update a user
+26-04-2026_18:36:19 [main] INFO  com.stepDefinition.PetstoreSteps - put user - endpoint initiated
+26-04-2026_18:36:19 [main] INFO  com.stepDefinition.PetstoreSteps - username : AP_love
+26-04-2026_18:36:19 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "code": 200,
+    "type": "unknown",
+    "message": "10199"
+}
+26-04-2026_18:36:19 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Update a user
+26-04-2026_18:36:19 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+26-04-2026_18:36:19 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get a user by username
+26-04-2026_18:36:20 [main] INFO  com.stepDefinition.PetstoreSteps - get user - endpoint initiated
+26-04-2026_18:36:20 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+26-04-2026_18:36:20 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Get a user by username
+26-04-2026_18:36:20 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+03-05-2026_12:15:06 [main] INFO  com.baseSteps.BaseSteps - Baseuri loaded
+03-05-2026_12:15:07 [main] INFO  com.baseSteps.BaseSteps - Starting test: Create a pet
+03-05-2026_12:15:12 [main] INFO  com.stepDefinition.PetstoreSteps - post pet - endpoint initiated
+03-05-2026_12:15:13 [main] INFO  com.stepDefinition.PetstoreSteps - Create a pet id : 219
+03-05-2026_12:15:13 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "id": 219,
+    "category": {
+        "id": 219,
+        "name": "Jimmy"
+    },
+    "name": "Jimmy",
+    "photoUrls": [
+        "jimmy.jpg"
+    ],
+    "tags": [
+        {
+            "id": 219,
+            "name": "Jimmy"
+        }
+    ],
+    "status": "available"
+}
+03-05-2026_12:15:13 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Create a pet
+03-05-2026_12:15:13 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+03-05-2026_12:15:13 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get a pet by petId
+03-05-2026_12:15:19 [main] INFO  com.stepDefinition.PetstoreSteps - get pet - endpoint initiated
+03-05-2026_12:15:19 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+03-05-2026_12:15:19 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Get a pet by petId
+03-05-2026_12:15:19 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+03-05-2026_12:15:19 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get a pet by status - negative test
+03-05-2026_12:15:20 [main] INFO  com.stepDefinition.PetstoreSteps - get pet - endpoint initiated
+03-05-2026_12:15:20 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+03-05-2026_12:15:20 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Get a pet by status - negative test
+03-05-2026_12:15:20 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+03-05-2026_12:15:20 [main] INFO  com.baseSteps.BaseSteps - Starting test: Create an user
+03-05-2026_12:15:22 [main] INFO  com.stepDefinition.PetstoreSteps - post user - endpoint initiated
+03-05-2026_12:15:22 [main] INFO  com.stepDefinition.PetstoreSteps - username : [AP_love]
+03-05-2026_12:15:22 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "code": 200,
+    "type": "unknown",
+    "message": "ok"
+}
+03-05-2026_12:15:22 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Create an user
+03-05-2026_12:15:22 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+03-05-2026_12:15:22 [main] INFO  com.baseSteps.BaseSteps - Starting test: Update an user
+03-05-2026_12:15:24 [main] INFO  com.stepDefinition.PetstoreSteps - put user - endpoint initiated
+03-05-2026_12:15:24 [main] INFO  com.stepDefinition.PetstoreSteps - username : AP_love
+03-05-2026_12:15:24 [main] INFO  com.stepDefinition.PetstoreSteps - Response : {
+    "code": 200,
+    "type": "unknown",
+    "message": "10199"
+}
+03-05-2026_12:15:24 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Update an user
+03-05-2026_12:15:24 [main] INFO  com.baseSteps.BaseSteps - ===============================================
+03-05-2026_12:15:24 [main] INFO  com.baseSteps.BaseSteps - Starting test: Get an user by username
+03-05-2026_12:15:33 [main] INFO  com.stepDefinition.PetstoreSteps - get user - endpoint initiated
+03-05-2026_12:15:33 [main] INFO  com.stepDefinition.PetstoreSteps - ===============================================
+03-05-2026_12:15:33 [main] INFO  com.baseSteps.BaseSteps - Test Passed - Get an user by username
+03-05-2026_12:15:33 [main] INFO  com.baseSteps.BaseSteps - ===============================================
